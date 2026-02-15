@@ -49,24 +49,7 @@ Socket.io
 
 UUID
 
-### 📁 Project Structure
-websocket-kanban/
-│
-├── backend/
-│   └── server.js
-│
-├── frontend/
-│   ├── src/
-│   │   ├── components/
-│   │   │   └── KanbanBoard.jsx
-│   │   ├── tests/
-│   │   │   ├── unit/
-│   │   │   ├── integration/
-│   │   │   └── e2e/
-│   │   └── main.jsx
-│   │
-│   ├── playwright.config.js
-│   └── package.json
+
 
 ### ⚙️ Installation & Setup
 ## 1️⃣ Clone Repository
@@ -147,3 +130,7 @@ Unit and Integration testing with mocks
 End-to-End testing with Playwright
 
 Clean project architecture
+
+## screenshot
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/94feec79-0f70-4caf-8e3c-22215dd5c901" />
+
